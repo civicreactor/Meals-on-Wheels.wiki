@@ -2,8 +2,8 @@ Hi there,
 
 Welcome to Meals On Wheels project.
 
-We are a Team of passionate individuals who want to use and share their skills for a nice purpose, gaining new skills, meeting like minded people and of course have fun doing that.
-There is no specific level or specific skills required, just passion and willing to be there.
+We are a Team of passionate individuals who want to use and share their knowledge and experience for a nice purpose, meeting like minded people and of course have fun doing that.
+There is no specific technologies or level of skills required, just passion and willing to be there.
 
 Please feel free to come and have a taste meeting us in person, new comers are always welcome, especially when for a good cause.
 
