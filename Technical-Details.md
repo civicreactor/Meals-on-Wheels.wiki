@@ -8,6 +8,14 @@ This is a Web Application developed to serve a [SOA Architecture](https://en.wik
 * SpringBoot
 * Hibernate
 
+## Modules
+The project is divided in two distinct modules
+
+* client
+* server
+
+If you want to run the whole web app you need both modules
+
 
 
 
