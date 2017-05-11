@@ -1,23 +1,15 @@
 Hi there,
 
+
+We are a Team of passionate individuals who want to use and share their skills for a nice purpose, gaining new skills, meeting like minded people and of course have fun doing that.
+There is no specific level or specific skills required, just passion and willing to be there.
+
+Please feel free to come and have a taste meeting us in person, new comers are always welcome, especially when it comes  spontaneously and for a good cause. 
+
 Welcome to Meals On Wheels project.
 
 
-## The Idea
-The idea is to create a web application to help all those people in need, giving them the opportunity to get a meal.
-The way this will be done is using the mechanism of Order -> Deliver
+Enjoy!
 
 
-## Actors
-There are three main Actors in the picture:
-
-* Charity Organisation
-* Driver
-* Customer
-
-
-## How it works
-The scenario will be:
-
-A Customer which is already registered to a Charity will make an Order and the Order will be assigned to a Driver that will be in charge of the delivery.
-
+The Meals on Wheels Team
