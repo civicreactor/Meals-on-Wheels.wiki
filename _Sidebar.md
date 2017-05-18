@@ -3,5 +3,5 @@
 * [Technical Details](https://github.com/civicreactor/Meals-on-Wheels/wiki/Technical-Details)
 * [Design](https://github.com/civicreactor/Meals-on-Wheels/wiki/Design)
 * [Developement](https://github.com/civicreactor/Meals-on-Wheels/wiki/Installation)
-** [Installation](https://github.com/civicreactor/Meals-on-Wheels/wiki/Installation)
-** [Reporting Bugs](https://github.com/civicreactor/Meals-on-Wheels/wiki/Reporting-Bugs)
+    * [Installation](https://github.com/civicreactor/Meals-on-Wheels/wiki/Installation)
+    * [Reporting Bugs](https://github.com/civicreactor/Meals-on-Wheels/wiki/Reporting-Bugs)
