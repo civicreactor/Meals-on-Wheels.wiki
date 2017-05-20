@@ -7,16 +7,3 @@ TODO
 
 ### Back End
 The back-end part is developed dictated by the [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) pattern enforcing it with the use of [IOC](https://en.wikipedia.org/wiki/Inversion_of_control) and [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection) techniques.
-
-
-## Modules
-The project is divided in two distinct modules
-
-* client
-* server
-
-
-
-
-
-
