@@ -17,7 +17,7 @@ As already mentioned, it is built following the MVC pattern and the way it has b
 - Services
 - Daos
 
-To help maintaining the decoupling, two sets of pojos have been created so that the Model and the View are truly independent. The two sets of pojos are in the following packages and the way they are used can be seen in the diagram below:
+To help maintaining the decoupling of each layer, two sets of [pojos](https://en.wikipedia.org/wiki/Plain_old_Java_object) have been created so that the Model and the View are truly independent. The two sets of [pojos](https://en.wikipedia.org/wiki/Plain_old_Java_object) are in the following packages and the way they are used can be seen in the diagram below:
 
 - Dtos
 - Models
