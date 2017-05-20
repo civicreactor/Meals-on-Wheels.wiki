@@ -5,7 +5,7 @@ Be sure you have the following software installed on your machine:
 
 * [Maven 3.0](https://maven.apache.org/)
 * Java 8
-* Npm
+* [Npm](https://en.wikipedia.org/wiki/Npm_(software))
 * Git Client
 
 
