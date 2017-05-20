@@ -7,7 +7,7 @@ If you want to contribute, you're welcome. Be sure to read the other pages of th
 * Angular2.js
 * Java 8
 * SpringBoot
-* Hibernate
+* [Hibernate](https://en.wikipedia.org/wiki/Hibernate_(framework))
 
 ## Plugins and Third Party Libraries
 * [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
