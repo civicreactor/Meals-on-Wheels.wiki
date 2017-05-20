@@ -25,4 +25,11 @@ Be sure you have the following software installed on your machine:
 
 3. Connect to the following urls to see the endpoint documentation and manage the in-memory database as well.
 
+   To use swagger and see the documentation open the following URL:
+   http://localhost:8080/meals-on-wheels/swagger-ui.html
+
+
+   To connect to the DB, open the following URL (see application.properties for credentials):
+   http://localhost:8080/meals-on-wheels/console/login.jsp
+
 
