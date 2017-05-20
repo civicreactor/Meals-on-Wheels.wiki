@@ -1,6 +1,3 @@
-## Modules
-The project is divided in two distinct modules
-
 * client
 * server
 
