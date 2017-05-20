@@ -19,7 +19,7 @@ TODO
 
 2. If you get BUILD SUCCESSFUL message then go one folder further, it's called target/ and run the following command:
 
-   `java -jar target/meals-on-wheels.jar`
+   `java -jar target/meals-on-wheels-0.0.1.jar`
 
    Well Done! Meals on Wheels back-end is up and running on your machine.
 
