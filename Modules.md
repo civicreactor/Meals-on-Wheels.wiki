@@ -10,14 +10,14 @@ TODO
 
 ### Server
 The Server module represents the back-end part.
-As already mentioned, it is built following the MVC pattern and the way it has been put in place is via the following packages:
+As already mentioned, it is built following the [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)pattern and the way it has been put in place is via the following packages:
 
 - Controllers
 - Facades
 - Services
 - Daos
 
-To help maintaining the decoupling of each layer, two sets of [pojos](https://en.wikipedia.org/wiki/Plain_old_Java_object) have been created so that the Model and the View are truly independent. The two sets of [pojos](https://en.wikipedia.org/wiki/Plain_old_Java_object) are in the following packages and the way they are used can be seen in the diagram below:
+To help maintaining the decoupling of each layer, two sets of [Pojo](https://en.wikipedia.org/wiki/Plain_old_Java_object)s have been created so that the Model and the View are truly independent. The two sets of [Pojo](https://en.wikipedia.org/wiki/Plain_old_Java_object)s are in the following packages and the way they are used can be seen in the diagram below:
 
 - Dtos
 - Models
