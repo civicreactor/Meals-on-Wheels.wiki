@@ -1,5 +1,5 @@
 * [Home](https://github.com/civicreactor/Meals-on-Wheels/wiki)
-* [Project Details](https://github.com/civicreactor/Meals-on-Wheels/wiki/Project-Details)
+* [Project Overview](https://github.com/civicreactor/Meals-on-Wheels/wiki/Project-Overview)
     * [Architecture](https://github.com/civicreactor/Meals-on-Wheels/wiki/Architecture)
     * [Modules](https://github.com/civicreactor/Meals-on-Wheels/wiki/Modules)
     * [Design](https://github.com/civicreactor/Meals-on-Wheels/wiki/Design)
