@@ -1,3 +1,5 @@
+The application is divided in two modules:
+
 * client
 * server
 
