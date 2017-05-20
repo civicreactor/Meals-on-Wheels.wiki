@@ -10,7 +10,7 @@ TODO
 
 ### Server
 The Server module represents the back-end part.
-As already mentioned, it is built following the [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)pattern and the way it has been put in place is via the following packages:
+As already mentioned, it is built following the [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) pattern and the way it has been put in place is via the following packages:
 
 - Controllers
 - Facades
