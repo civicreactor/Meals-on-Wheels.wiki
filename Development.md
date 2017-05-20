@@ -2,3 +2,15 @@ This section will cover all those aspects of the web application for technical p
 
 If you want to contribute, you're welcome. Be sure to read the other pages of the this section.
 
+
+## Frameworks and Languages
+* Angular2.js
+* Java 8
+* SpringBoot
+* Hibernate
+
+## Plugins and Third Party Libraries
+* [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
+* [Swagger](http://swagger.io/)
+* [Dozer](http://dozer.sourceforge.net/)
+
