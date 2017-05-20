@@ -1,4 +1,4 @@
-Before download and install the project, be sure you are aware of its structure reading [this](https://github.com/civicreactor/Meals-on-Wheels/wiki/Architecture) and [this]((https://github.com/civicreactor/Meals-on-Wheels/wiki/Modules)).
+Before download and install the project, be sure you are aware of its structure reading [this](https://github.com/civicreactor/Meals-on-Wheels/wiki/Architecture) and [this](https://github.com/civicreactor/Meals-on-Wheels/wiki/Modules).
 
 # Pre-Requirements
 Be sure you have the following software installed on your machine:
