@@ -6,6 +6,7 @@ This is a Web Application developed to serve a [SOA Architecture](https://en.wik
 
 
 ### Back End
+The back-end part is developed following the MVC pattern enforcing it with the use of IOC and Dependency Injection techniques.
 
 
 ## Modules
