@@ -15,3 +15,5 @@ There are three main Actors in the picture:
 
 A Customer which is already registered to a Charity will make an Order and the Order will be assigned to a Driver that will be in charge of the delivery.
 
+As soon as the first milestone will be released, we'll publish the url so that you can eventually try it yourself.
+
