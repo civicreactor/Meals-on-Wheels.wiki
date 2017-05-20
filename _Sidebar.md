@@ -1,7 +1,7 @@
 * [Home](https://github.com/civicreactor/Meals-on-Wheels/wiki)
 * [Project Description](https://github.com/civicreactor/Meals-on-Wheels/wiki/Project-Description)
 * [Design](https://github.com/civicreactor/Meals-on-Wheels/wiki/Design)
-* [Developement](https://github.com/civicreactor/Meals-on-Wheels/wiki/Developement)
+* [Development](https://github.com/civicreactor/Meals-on-Wheels/wiki/Development)
     * [Technical Details](https://github.com/civicreactor/Meals-on-Wheels/wiki/Technical-Details)
     * [Installation](https://github.com/civicreactor/Meals-on-Wheels/wiki/Installation)
     * [Coding Standards](https://github.com/civicreactor/Meals-on-Wheels/wiki/Coding-Standards)
