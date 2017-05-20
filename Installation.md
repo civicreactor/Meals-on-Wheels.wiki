@@ -10,7 +10,7 @@ Be sure you have the following software installed on your machine:
 
 
 # Front End
-
+TODO
 
 # Back End
 1. Go in the server/meals-on-wheels folder and run the following command:
