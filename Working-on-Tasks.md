@@ -11,5 +11,7 @@ When a ticket is assigned and the job has started, it will pass through a workfl
 The status of the ticket must reflect the situation the code base is in that specific moment in time.
 
 **In Progress**: the development of the functionality is work in progress
+
 **Code Review**: the development is finished and the code is ready to be reviewed by an Admin.
+
 **Closed**: the code has been merged with the master branch
