@@ -5,7 +5,12 @@ The application is divided in two modules:
 
 
 ### Client
-TODO
+The Client module represents the front-end part.
+It is build respecting the patterns dictated by the Angular2 framework dividing responsibilities and organizing the code in the following packages:
+
+- Components 
+- Services
+- Models
 
 ### Server
 The Server module represents the back-end part.
